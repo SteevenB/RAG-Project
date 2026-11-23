@@ -1,0 +1,15 @@
+INCIDENT RUNBOOK: AUTH-WORKER HIGH LATENCY (SEV-2)
+
+1. Overview and Alert Threshold
+This runbook applies when the `auth-worker` microservice p99 authentication latency exceeds 800 ms for more than 5 consecutive minutes, or when HTTP 503 error rates rise above 2%. Primary impact includes delayed user logins and API token validation timeouts across NovaTech web applications.
+
+2. Initial Triage
+First, inspect the Grafana "Auth & Session Overview" dashboard to check Redis session cache hit rates. A cache hit ratio dropping below 85% typically indicates aggressive memory eviction or an expired TLS certificate on the `redis-auth-cluster`. Next, check PostgreSQL connection pool saturation on the primary identity database (`id-db-prod-01`).
+
+3. Immediate Mitigation Steps
+If CPU utilization on `auth-worker` pods is above 80%, scale the deployment replicas from 4 to 8 using the command:
+`kubectl scale deployment auth-worker -n prod-identity --replicas=8`
+If Redis latency is the root cause, flush stale session keys or trigger a rolling restart of the read replicas before scaling the worker pods.
+
+4. Escalation and Post-Mortem
+If latency does not drop below 400 ms within 15 minutes of scaling, page the on-call Identity Platform Lead via PagerDuty. All SEV-2 incidents require a blameless post-mortem document logged in Confluence within 48 hours of resolution.

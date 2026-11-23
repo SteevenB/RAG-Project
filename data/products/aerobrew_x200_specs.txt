@@ -1,0 +1,13 @@
+PRODUCT SPECIFICATION SHEET: AEROBREW X200 ESPRESSO MACHINE
+
+1. Brewing System and Performance
+The AeroBrew X200 is a semi-automatic dual-boiler espresso machine designed for prosumers and small office kitchens. It features independent stainless-steel boilers for brewing (0.75 L) and steam (1.5 L), controlled by a dual PID temperature controller accurate to ±0.5°C. A commercial-grade 9-bar rotary vane pump ensures quiet operation and stable extraction pressure.
+
+2. Physical Dimensions and Power
+The chassis is constructed from brushed 304 stainless steel. External dimensions are 28 cm wide, 41 cm deep, and 36 cm high, with a dry weight of 14.5 kg. The removable water reservoir holds 2.2 liters and includes an integrated resin water-softening filter. Power consumption is 1850 W on a standard 230V / 50Hz circuit, with a cold-start warm-up time of 4 minutes.
+
+3. Maintenance and Cleaning
+Users must backflush the brew group with blind filter baskets weekly using espresso cleaning tablets. Descaling the boilers is recommended every 60 brew cycles (or every 2 months) using a food-grade citric acid solution. The drip tray holds 800 ml and features a red mechanical float indicator when full.
+
+4. Box Contents and SKU
+Each unit ships with a 58 mm bottomless portafilter, single and double filter baskets, a calibrated 30 lb tamper, a 350 ml stainless-steel frothing pitcher, and a cleaning brush. Official SKU: AB-X200-EU.

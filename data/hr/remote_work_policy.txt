@@ -1,0 +1,13 @@
+REMOTE WORK AND EXPENSE POLICY - NOVATECH (2026)
+
+1. Eligibility and Schedule
+Permanent employees who have completed their probationary period may work remotely up to 3 days per week, subject to written approval from their team manager. Fixed remote days must be logged in the HRIS portal before the 25th of each month for the following month. On-site attendance remains mandatory for client meetings or team offsites.
+
+2. Working Hours and Availability
+On remote workdays, employees must remain reachable on Slack and by phone during core collaborative hours, defined as 10:00 AM to 12:00 PM and 2:00 PM to 4:30 PM (CET). The right to disconnect applies fully outside standard working hours.
+
+3. Expense Reimbursement
+NovaTech provides a flat monthly stipend of €45 net to cover home internet and electricity costs. In addition, a one-time allowance of up to €500 (including VAT) is granted for purchasing ergonomic equipment (office chair, external monitor, keyboard). Receipts must be submitted via the Expensya portal within 30 calendar days of purchase.
+
+4. IT Security
+Using the corporate VPN is mandatory when accessing internal servers and customer databases. Working from an unsecured public Wi-Fi network or transferring internal files to personal storage devices is strictly prohibited.
