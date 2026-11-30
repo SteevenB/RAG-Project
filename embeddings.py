@@ -1,0 +1,1 @@
+#notre modèle d'embedding, charge le modèle Transformer, gère le passage sur CPU/GPU, transforme les textes en tenseurs et s'occupe de la sauvegarde/chargement de ces tenseurs sur le disque

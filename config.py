@@ -1,0 +1,1 @@
+#configurer chemins des dossiers, nom du modèle d'embedding, taille des morceaux de texte, nombre de résultats à récupérer

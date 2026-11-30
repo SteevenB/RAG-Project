@@ -1,0 +1,1 @@
+je vais juste stocker ici les tenseurs etc du modèle

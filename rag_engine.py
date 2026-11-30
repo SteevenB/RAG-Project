@@ -1,0 +1,1 @@
+#Fait le lien entre la question de l'utilisateur, le calcul de similarité avec tes vecteurs sauvegardés, la construction du prompt enrichi et l'appel au LLM final.
