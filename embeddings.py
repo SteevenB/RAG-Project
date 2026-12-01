@@ -31,6 +31,23 @@ class EmbeddingModel:
         #normalization
         return F.normalize(result, p=2, dim=1) #p=2 for euclidean distance, dim=1 to normalize each vector of each text
 
+    #saving and loading embeddings and chunks to disk
+    def save_index(self, embeddings, chunks, filepath):
+        #save embeddings and chunks to disk
+        embeddings = embeddings.cpu() #move to cpu before saving
+        torch.save({"embeddings": embeddings, "chunks": chunks}, filepath)
 
+    def load_index(self, filepath):
+        #load embeddings and chunks from disk
+        data = torch.load(filepath, map_location=self.device)
+        return data["embeddings"], data["chunks"]
+
+#testing :)
+if __name__ == "__main__":
+    #test the embedding model
+    model = EmbeddingModel()
+    texts = ["Bonjour, comment ça va ?", "Hello, how are you?", "Hola, ¿cómo estás?"]
+    embeddings = model.encode(texts)
+    #print(embeddings)
 
             
