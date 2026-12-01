@@ -25,6 +25,7 @@ def process_directory(directory_path):
             all_chunks.append({"text": chunk, "source": file_path.name})
     return all_chunks
 
+#testing :)
 if __name__=="__main__":
     path=Path(__file__).resolve().parent / "data"
     processed_chunks=process_directory(path)
