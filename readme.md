@@ -29,8 +29,8 @@ I built this project to understand the underlying mechanics of semantic search a
 Clone the repo and create a virtual environment:
 
 ```bash
-git clone https://github.com
-cd your-repo-name
+git clone https://github.comhttps://github.com/SteevenB/RAG-Project.git
+cd RAG-Project
 python -m venv .venv
 
 # Windows
