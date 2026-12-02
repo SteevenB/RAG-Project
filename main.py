@@ -1,9 +1,8 @@
-#importe les fichiers pour que tout marche ici
+#IF YOU WANT TO ADD DATA, PUT IT IN /data/ , DELETE index.pt THAT YOU CREATED FIRST, AND RUN main.py AGAIN, IT WILL REBUILD THE INDEX
 from pathlib import Path
 from ingestion import process_directory
 from embeddings import EmbeddingModel
 from rag_engine import RAGEngine
-#penser à lui ajouter un système d'arguments en ligne de commande (comme argparse) pour pouvoir lancer soit --index (mettre à jour la base), soit --ask " question". (peut-être)
 
 if __name__=="__main__":
     root=Path(__file__).resolve().parent
