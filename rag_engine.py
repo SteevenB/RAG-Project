@@ -32,7 +32,7 @@ class RAGEngine:
 
         context = "\n\n".join([f"Source: {chunk['source']}\nTexte: {chunk['text']}" for chunk, _ in retrieved_chunks]) #don't need the score, just the text and source of the chunk
 
-        to_send= [{"role": "system", "content": "Tu es un assistant précis, réponds à la question uniquement en utilisant le contexte donné. Si le contexte ne contient pas la réponse, réponds honnêtement que tu ne sais pas."},{"role": "user", "content": f"Contexte:\n{context}\n\nQuestion: {query}"}]
+        to_send= [{"role": "system", "content": "Tu es un assistant précis, réponds à la question uniquement en utilisant le contexte donné. Si l'information est absente, dis simplement que tu ne disposes pas de cette information dans la base de connaissances. Réponds toujours dans la langue utilisée par l'utilisateur dans sa question."},{"role": "user", "content": f"Contexte:\n{context}\n\nQuestion: {query}"}]
 
         
         return to_send
