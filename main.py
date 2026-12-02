@@ -1,4 +1,5 @@
 #IF YOU WANT TO ADD DATA, PUT IT IN /data/ , DELETE index.pt THAT YOU CREATED FIRST, AND RUN main.py AGAIN, IT WILL REBUILD THE INDEX
+#adding an argument parser could be an improvement to avoid having to delete the index.pt file every time you want to add data, but for now it's just a simple script to test the RAG engine
 from pathlib import Path
 from ingestion import process_directory
 from embeddings import EmbeddingModel
