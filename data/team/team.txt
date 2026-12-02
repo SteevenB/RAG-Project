@@ -1,0 +1,21 @@
+NOVATECH ENGINEERING & PRODUCT TEAMS (2026)
+
+1. Core Platform & Infrastructure Team
+Lead: Sarah Jenkins (Staff DevOps Engineer)
+Members: Marcus Vance (Cloud Architect), Elena Rostova (Site Reliability Engineer), David Chen (Security Specialist).
+Focus: Manages Kubernetes clusters (`prod-identity`), Redis caching layers, PostgreSQL database reliability, and CI/CD pipelines.
+On-call rotation: Weekly rotation every Monday at 09:00 UTC.
+
+2. AI & Data Science Team
+Lead: Marco (Lead AI Engineer)
+Members: Dr. Aris Thorne (NLP Researcher), Maya Lin (MLOps Engineer), Lucas Moreau (Data Engineer).
+Focus: Develops internal RAG systems, PyTorch embedding pipelines, local LLM deployments, and automated document indexing.
+
+3. Product & Frontend Experience Team
+Lead: Chloe Dubois (Senior Product Manager)
+Members: Samira Patel (Lead UX/UI Designer), Tomislav Kovač (Senior React Developer), Nina Ricci (QA Automation Engineer).
+Focus: Designs user-facing web applications, internal dashboards, accessibility standards, and end-to-end testing.
+
+4. Cross-Team Collaboration Rules
+Sprint Planning: Every second Tuesday at 10:00 AM CET across all three teams.
+Incident Escalation: Any production alert on `auth-worker` or database latency must be reported immediately to the Core Platform on-call engineer via the `#ops-alerts` channel.
