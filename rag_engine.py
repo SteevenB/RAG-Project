@@ -17,7 +17,7 @@ class RAGEngine:
         results=[]
         for i in range(len(top_results.indices)):
             index = top_results.indices[i].item()
-            score = top_results.values[i].item()
+            score = top_results.values[i].item() #value is just here for testing and visual comprehension, not used in the final result
             chunk = self.doc_chunks[index]
             print(f"Chunk: {chunk}, Score: {score}")
             results.append((chunk, score))
