@@ -23,14 +23,14 @@ class RAGEngine:
             index = top_results.indices[i].item()
             score = top_results.values[i].item() #value is just here for testing and visual comprehension, not used in the final result
             chunk = self.doc_chunks[index]
-            print(f"Chunk: {chunk}, Score: {score}")
+            #print(f"Chunk: {chunk}, Score: {score}")
             results.append((chunk, score))
 
         return results
 
     def generate_prompt(self, query, retrieved_chunks):
 
-        context = "\n\n".join([f"Source: {chunk['source']}\nTexte: {chunk['text']}" for chunk, _ in retrieved_chunks]) #don't need the score, just the text and source of the chunk
+        context = "\n\n".join([f"Source: {chunk['source']}\nTexte: {chunk['text']}" for chunk, _ in retrieved_chunks]) #don't need the score, just the text and source of the chunk, left it inside if you want to check the value
 
         to_send= [{"role": "system", "content": "Tu es un assistant précis, réponds à la question uniquement en utilisant le contexte donné. Si l'information est absente, dis simplement que tu ne disposes pas de cette information dans la base de connaissances. Réponds toujours dans la langue utilisée par l'utilisateur dans sa question."},{"role": "user", "content": f"Contexte:\n{context}\n\nQuestion: {query}"}]
 
